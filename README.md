@@ -9,6 +9,7 @@ Portfolio: [eduardogoriajr-portfolio.vercel.app](https://eduardogoriajr-portfoli
 - **[file-flow](https://github.com/eduardogoriajr/file-flow)**: Python CLI for organizing local folders using PDF/DOCX content rules, EXIF dates, SHA-256 deduplication, SQLite undo, and a live watcher.
 - **[homelab-cloud](https://github.com/eduardogoriajr/homelab-cloud)**: Self-hosted homelab and cloud infrastructure scripts.
 - **[rbac-hris](https://github.com/eduardogoriajr/rbac-hris)**: Role-based HR and payroll desktop app (VB.NET, WPF, MySQL) with IAM, department scoping, and audit logs.
+- **[mini-side-hustle](https://github.com/eduardogoriajr/mini-side-hustle)**: Offline Android budget, sales, and inventory tracker for small businesses (Kotlin, Jetpack Compose, Room, PDF/CSV export).
 - **[StudentManagementSystem](https://github.com/eduardogoriajr/StudentManagementSystem)**: Java/Maven app packaged with Docker and GitHub Actions CI/CD publishing to GHCR.
 - **[vrealm](https://github.com/eduardogoriajr/vrealm)**: Social web app in TypeScript ([live](https://vrealm-beta.vercel.app)).
 - **[Computer_System_Servicing_LMS](https://github.com/eduardogoriajr/Computer_System_Servicing_LMS)**: Interactive PC builder and Computer System Servicing LMS ([live](https://learn2buildit.vercel.app)).
