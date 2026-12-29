@@ -1,24 +1,23 @@
 # Eduardo S. Goria Jr.
 
-BSIT student building desktop apps, CLI tools, mobile apps, and web projects.
+BSIT student focusing on AI, cloud infrastructure, Linux/homelab setups, and backend/desktop tooling.
 
 Portfolio: [eduardogoriajr-portfolio.vercel.app](https://eduardogoriajr-portfolio.vercel.app)
 
-## Selected Projects
+## Projects
 
-- **[file-flow](https://github.com/eduardogoriajr/file-flow)** — Python CLI directory organizer with PDF/DOCX content routing, EXIF date sorting, SHA-256 deduplication, SQLite-backed undo, and real-time folder watching.
-- **[rbac-hris](https://github.com/eduardogoriajr/rbac-hris)** — Role-based HR and payroll system (VB.NET, WPF, MySQL) enforcing IAM, department scoping, and immutable audit logs at the data layer.
-- **[mini-side-hustle](https://github.com/eduardogoriajr/mini-side-hustle)** — Offline Android budget and inventory tracker for small businesses (Kotlin, Jetpack Compose, Room, PDF/CSV export).
-- **[homelab-cloud](https://github.com/eduardogoriajr/homelab-cloud)** — Self-hosted homelab and cloud setup scripts.
-- **[StudentManagementSystem](https://github.com/eduardogoriajr/StudentManagementSystem)** — Java/Maven student management system packaged with Docker and GitHub Actions CI/CD to GHCR.
-- **[vrealm](https://github.com/eduardogoriajr/vrealm)** — Social web app built with TypeScript ([live](https://vrealm-beta.vercel.app)).
-- **[Computer_System_Servicing_LMS](https://github.com/eduardogoriajr/Computer_System_Servicing_LMS)** — Interactive PC builder and Computer System Servicing LMS ([live](https://learn2buildit.vercel.app)).
+- **[file-flow](https://github.com/eduardogoriajr/file-flow)**: Python CLI for organizing local folders using PDF/DOCX content rules, EXIF dates, SHA-256 deduplication, SQLite undo, and a live watcher.
+- **[homelab-cloud](https://github.com/eduardogoriajr/homelab-cloud)**: Self-hosted homelab and cloud infrastructure scripts.
+- **[rbac-hris](https://github.com/eduardogoriajr/rbac-hris)**: Role-based HR and payroll desktop app (VB.NET, WPF, MySQL) with IAM, department scoping, and audit logs.
+- **[StudentManagementSystem](https://github.com/eduardogoriajr/StudentManagementSystem)**: Java/Maven app packaged with Docker and GitHub Actions CI/CD publishing to GHCR.
+- **[vrealm](https://github.com/eduardogoriajr/vrealm)**: Social web app in TypeScript ([live](https://vrealm-beta.vercel.app)).
+- **[Computer_System_Servicing_LMS](https://github.com/eduardogoriajr/Computer_System_Servicing_LMS)**: Interactive PC builder and Computer System Servicing LMS ([live](https://learn2buildit.vercel.app)).
 
-## Stack
+## What I Work With
 
-- **Languages:** Python, TypeScript, JavaScript, Kotlin, Java, VB.NET, C#, SQL
-- **UI & Mobile:** React, Jetpack Compose, WPF / XAML, Tailwind CSS, Bootstrap
-- **Data & Infra:** MySQL, SQLite, Docker, GitHub Actions, Linux, Google Cloud, Vercel
+- **Cloud & AI:** Google Cloud, Vertex AI, Gemini, ADK, Docker, GitHub Actions, Linux
+- **Languages:** Python, Java, TypeScript, JavaScript, VB.NET, C++, PHP, SQL
+- **Data & Web:** MySQL, SQLite, HTML/CSS, React, WPF, Vercel
 
 ## Links
 
